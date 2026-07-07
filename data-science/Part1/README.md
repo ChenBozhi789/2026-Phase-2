@@ -29,9 +29,9 @@ To help you analyze and preprocess your datasets, we have split up EDA and data 
    
 ### 1. Find all variables and understand them
 
-- Load chosen datasets from the [datasets folder](datasets/) into your notebook and display the first ten instances.
-- Provide key statistical measures such as mean and standard deviation without hardcoding them.
-- Visualize numerical columns through appropriate plots, e.g. bar plots, histograms, box and whisker plots, etc.
+- Load chosen datasets from the [datasets folder](datasets/) into your notebook and **display the first ten instances**. ✅
+- Provide key statistical measures such as **mean** and **standard deviation** without hardcoding them.✅
+- Visualize **numerical columns** through appropriate plots, e.g. **bar plots**, **histograms**, **box** and **whisker plots**, etc.✅
 - Convert data types of columns as needed, ensuring all values fed into machine learning models are numerical.
 
 ### 2. Visualize data
