@@ -90,7 +90,7 @@ To complete this part, please include the following items in your repository:
 1. **Task Completion**
 
     - **Find all variables and understand them**
-        - You have read in your chosen datasets appropriately and imported the correct packages.
+        - You have read in your chosen datasets appropriately and imported the correct packages. ✅
         - You have demonstrated a good understanding of your chosen datasets, by showing, analysing, or correctly calculating (but not limited to) the following:
             - Number of instances and features.
             - Data types of each column.
