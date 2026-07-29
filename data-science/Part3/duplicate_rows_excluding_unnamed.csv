@@ -1,0 +1,529 @@
+CSV Row Number,Unnamed: 0,Order ID,Product,Quantity Ordered,Price Each,Order Date,Purchase Address,Month,Sales,City,Hour,Duplicate Group ID
+439,439,296081,Flatscreen TV,1,300.0,2019-12-30 16:52:00,"970 Sunset St, Austin, TX 73301",12,300.0, Austin,16,1
+440,440,296081,Flatscreen TV,1,300.0,2019-12-30 16:52:00,"970 Sunset St, Austin, TX 73301",12,300.0, Austin,16,1
+1728,1734,297311,Bose SoundSport Headphones,1,99.99,2019-12-07 07:30:00,"858 Willow St, Los Angeles, CA 90001",12,99.99, Los Angeles,7,2
+1729,1735,297311,Bose SoundSport Headphones,1,99.99,2019-12-07 07:30:00,"858 Willow St, Los Angeles, CA 90001",12,99.99, Los Angeles,7,2
+2813,2821,298358,Apple Airpods Headphones,1,150.0,2019-12-04 15:57:00,"482 8th St, San Francisco, CA 94016",12,150.0, San Francisco,15,3
+2814,2822,298358,Apple Airpods Headphones,1,150.0,2019-12-04 15:57:00,"482 8th St, San Francisco, CA 94016",12,150.0, San Francisco,15,3
+3120,3130,298657,Lightning Charging Cable,1,14.95,2019-12-01 18:22:00,"428 12th St, Atlanta, GA 30301",12,14.95, Atlanta,18,4
+3121,3131,298657,Lightning Charging Cable,1,14.95,2019-12-01 18:22:00,"428 12th St, Atlanta, GA 30301",12,14.95, Atlanta,18,4
+3364,3376,298883,Wired Headphones,1,11.99,2019-12-28 18:07:00,"516 Willow St, Los Angeles, CA 90001",12,11.99, Los Angeles,18,5
+3365,3377,298883,Wired Headphones,1,11.99,2019-12-28 18:07:00,"516 Willow St, Los Angeles, CA 90001",12,11.99, Los Angeles,18,5
+3472,3485,298988,Wired Headphones,1,11.99,2019-12-26 16:11:00,"528 8th St, Austin, TX 73301",12,11.99, Austin,16,6
+3473,3486,298988,Wired Headphones,1,11.99,2019-12-26 16:11:00,"528 8th St, Austin, TX 73301",12,11.99, Austin,16,6
+4628,4649,300085,AA Batteries (4-pack),1,3.84,2019-12-17 14:01:00,"601 Spruce St, Boston, MA 02215",12,3.84, Boston,14,7
+4629,4650,300085,AA Batteries (4-pack),1,3.84,2019-12-17 14:01:00,"601 Spruce St, Boston, MA 02215",12,3.84, Boston,14,7
+4664,4685,300119,Wired Headphones,1,11.99,2019-12-30 13:22:00,"533 Jackson St, Seattle, WA 98101",12,11.99, Seattle,13,8
+4665,4686,300119,Wired Headphones,1,11.99,2019-12-30 13:22:00,"533 Jackson St, Seattle, WA 98101",12,11.99, Seattle,13,8
+4673,4695,300127,Wired Headphones,1,11.99,2019-12-10 08:55:00,"385 Center St, Dallas, TX 75001",12,11.99, Dallas,8,9
+4674,4696,300127,Wired Headphones,1,11.99,2019-12-10 08:55:00,"385 Center St, Dallas, TX 75001",12,11.99, Dallas,8,9
+6289,6319,301693,AAA Batteries (4-pack),1,2.99,2019-12-20 16:44:00,"536 Spruce St, San Francisco, CA 94016",12,2.99, San Francisco,16,10
+6290,6320,301693,AAA Batteries (4-pack),1,2.99,2019-12-20 16:44:00,"536 Spruce St, San Francisco, CA 94016",12,2.99, San Francisco,16,10
+6380,6410,301780,AA Batteries (4-pack),1,3.84,2019-12-09 00:54:00,"985 South St, San Francisco, CA 94016",12,3.84, San Francisco,0,11
+6381,6411,301780,AA Batteries (4-pack),1,3.84,2019-12-09 00:54:00,"985 South St, San Francisco, CA 94016",12,3.84, San Francisco,0,11
+7492,7529,302846,Lightning Charging Cable,1,14.95,2019-12-22 18:54:00,"489 9th St, Boston, MA 02215",12,14.95, Boston,18,12
+7493,7530,302846,Lightning Charging Cable,1,14.95,2019-12-22 18:54:00,"489 9th St, Boston, MA 02215",12,14.95, Boston,18,12
+8466,8509,303777,Apple Airpods Headphones,1,150.0,2019-12-30 15:35:00,"75 Washington St, Los Angeles, CA 90001",12,150.0, Los Angeles,15,13
+8467,8510,303777,Apple Airpods Headphones,1,150.0,2019-12-30 15:35:00,"75 Washington St, Los Angeles, CA 90001",12,150.0, Los Angeles,15,13
+9088,9135,304375,Lightning Charging Cable,1,14.95,2019-12-13 00:38:00,"272 North St, Los Angeles, CA 90001",12,14.95, Los Angeles,0,14
+9089,9136,304375,Lightning Charging Cable,1,14.95,2019-12-13 00:38:00,"272 North St, Los Angeles, CA 90001",12,14.95, Los Angeles,0,14
+9250,9297,304531,Wired Headphones,1,11.99,2019-12-27 00:44:00,"306 Jackson St, Los Angeles, CA 90001",12,11.99, Los Angeles,0,15
+9251,9298,304531,Wired Headphones,1,11.99,2019-12-27 00:44:00,"306 Jackson St, Los Angeles, CA 90001",12,11.99, Los Angeles,0,15
+9494,9541,304761,USB-C Charging Cable,1,11.95,2019-12-22 09:51:00,"506 8th St, San Francisco, CA 94016",12,11.95, San Francisco,9,16
+9495,9542,304761,USB-C Charging Cable,1,11.95,2019-12-22 09:51:00,"506 8th St, San Francisco, CA 94016",12,11.95, San Francisco,9,16
+10184,10231,305423,Wired Headphones,1,11.99,2019-12-31 10:58:00,"702 Chestnut St, San Francisco, CA 94016",12,11.99, San Francisco,10,17
+10185,10232,305423,Wired Headphones,1,11.99,2019-12-31 10:58:00,"702 Chestnut St, San Francisco, CA 94016",12,11.99, San Francisco,10,17
+10578,10629,305804,34in Ultrawide Monitor,1,379.99,2019-12-15 21:53:00,"445 Main St, San Francisco, CA 94016",12,379.99, San Francisco,21,18
+10579,10630,305804,34in Ultrawide Monitor,1,379.99,2019-12-15 21:53:00,"445 Main St, San Francisco, CA 94016",12,379.99, San Francisco,21,18
+10706,10759,305928,ThinkPad Laptop,1,999.99,2019-12-08 16:33:00,"637 North St, Los Angeles, CA 90001",12,999.99, Los Angeles,16,19
+10707,10760,305928,ThinkPad Laptop,1,999.99,2019-12-08 16:33:00,"637 North St, Los Angeles, CA 90001",12,999.99, Los Angeles,16,19
+10735,10788,305954,Bose SoundSport Headphones,1,99.99,2019-12-13 11:57:00,"289 Pine St, Boston, MA 02215",12,99.99, Boston,11,20
+10736,10789,305954,Bose SoundSport Headphones,1,99.99,2019-12-13 11:57:00,"289 Pine St, Boston, MA 02215",12,99.99, Boston,11,20
+11104,11157,306308,Flatscreen TV,1,300.0,2019-12-13 18:00:00,"960 Hill St, Seattle, WA 98101",12,300.0, Seattle,18,21
+11105,11158,306308,Flatscreen TV,1,300.0,2019-12-13 18:00:00,"960 Hill St, Seattle, WA 98101",12,300.0, Seattle,18,21
+11259,11312,306458,27in 4K Gaming Monitor,1,389.99,2019-12-22 11:27:00,"641 West St, Atlanta, GA 30301",12,389.99, Atlanta,11,22
+11260,11313,306458,27in 4K Gaming Monitor,1,389.99,2019-12-22 11:27:00,"641 West St, Atlanta, GA 30301",12,389.99, Atlanta,11,22
+11288,11341,306485,Lightning Charging Cable,1,14.95,2019-12-01 21:57:00,"337 9th St, San Francisco, CA 94016",12,14.95, San Francisco,21,23
+11289,11342,306485,Lightning Charging Cable,1,14.95,2019-12-01 21:57:00,"337 9th St, San Francisco, CA 94016",12,14.95, San Francisco,21,23
+11947,12007,307114,Apple Airpods Headphones,1,150.0,2019-12-13 16:17:00,"512 Maple St, Portland, OR 97035",12,150.0, Portland,16,24
+11948,12008,307114,Apple Airpods Headphones,1,150.0,2019-12-13 16:17:00,"512 Maple St, Portland, OR 97035",12,150.0, Portland,16,24
+12711,12779,307861,Lightning Charging Cable,1,14.95,2019-12-29 13:01:00,"124 Cherry St, San Francisco, CA 94016",12,14.95, San Francisco,13,25
+12712,12780,307861,Lightning Charging Cable,1,14.95,2019-12-29 13:01:00,"124 Cherry St, San Francisco, CA 94016",12,14.95, San Francisco,13,25
+12776,12844,307923,Lightning Charging Cable,1,14.95,2019-12-07 07:56:00,"526 13th St, Los Angeles, CA 90001",12,14.95, Los Angeles,7,26
+12777,12845,307923,Lightning Charging Cable,1,14.95,2019-12-07 07:56:00,"526 13th St, Los Angeles, CA 90001",12,14.95, Los Angeles,7,26
+13232,13305,308362,AAA Batteries (4-pack),1,2.99,2019-12-31 10:18:00,"914 Pine St, San Francisco, CA 94016",12,2.99, San Francisco,10,27
+13233,13306,308362,AAA Batteries (4-pack),1,2.99,2019-12-31 10:18:00,"914 Pine St, San Francisco, CA 94016",12,2.99, San Francisco,10,27
+13558,13632,308671,27in 4K Gaming Monitor,1,389.99,2019-12-28 10:52:00,"773 Johnson St, San Francisco, CA 94016",12,389.99, San Francisco,10,28
+13559,13633,308671,27in 4K Gaming Monitor,1,389.99,2019-12-28 10:52:00,"773 Johnson St, San Francisco, CA 94016",12,389.99, San Francisco,10,28
+13908,13982,309008,Apple Airpods Headphones,1,150.0,2019-12-23 22:13:00,"161 Pine St, Austin, TX 73301",12,150.0, Austin,22,29
+13909,13983,309008,Apple Airpods Headphones,1,150.0,2019-12-23 22:13:00,"161 Pine St, Austin, TX 73301",12,150.0, Austin,22,29
+13949,14023,309045,Apple Airpods Headphones,1,150.0,2019-12-14 20:00:00,"358 Chestnut St, New York City, NY 10001",12,150.0, New York City,20,30
+13950,14024,309045,Apple Airpods Headphones,1,150.0,2019-12-14 20:00:00,"358 Chestnut St, New York City, NY 10001",12,150.0, New York City,20,30
+15476,15553,310524,Bose SoundSport Headphones,1,99.99,2019-12-21 10:58:00,"319 8th St, Portland, OR 97035",12,99.99, Portland,10,31
+15477,15554,310524,Bose SoundSport Headphones,1,99.99,2019-12-21 10:58:00,"319 8th St, Portland, OR 97035",12,99.99, Portland,10,31
+17870,17955,312825,Bose SoundSport Headphones,1,99.99,2019-12-03 23:33:00,"615 1st St, New York City, NY 10001",12,99.99, New York City,23,32
+17871,17956,312825,Bose SoundSport Headphones,1,99.99,2019-12-03 23:33:00,"615 1st St, New York City, NY 10001",12,99.99, New York City,23,32
+18489,18576,313410,Wired Headphones,1,11.99,2019-12-27 19:47:00,"6 Hill St, San Francisco, CA 94016",12,11.99, San Francisco,19,33
+18490,18577,313410,Wired Headphones,1,11.99,2019-12-27 19:47:00,"6 Hill St, San Francisco, CA 94016",12,11.99, San Francisco,19,33
+18817,18906,313728,Wired Headphones,1,11.99,2019-12-28 14:40:00,"872 7th St, New York City, NY 10001",12,11.99, New York City,14,34
+18818,18907,313728,Wired Headphones,1,11.99,2019-12-28 14:40:00,"872 7th St, New York City, NY 10001",12,11.99, New York City,14,34
+19734,19830,314614,AA Batteries (4-pack),1,3.84,2019-12-02 14:47:00,"20 Lake St, San Francisco, CA 94016",12,3.84, San Francisco,14,35
+19735,19831,314614,AA Batteries (4-pack),1,3.84,2019-12-02 14:47:00,"20 Lake St, San Francisco, CA 94016",12,3.84, San Francisco,14,35
+19797,19893,314675,AA Batteries (4-pack),1,3.84,2019-12-26 09:01:00,"927 13th St, San Francisco, CA 94016",12,3.84, San Francisco,9,36
+19798,19894,314675,AA Batteries (4-pack),1,3.84,2019-12-26 09:01:00,"927 13th St, San Francisco, CA 94016",12,3.84, San Francisco,9,36
+20348,20451,315204,Wired Headphones,1,11.99,2019-12-12 12:41:00,"680 6th St, San Francisco, CA 94016",12,11.99, San Francisco,12,37
+20349,20452,315204,Wired Headphones,1,11.99,2019-12-12 12:41:00,"680 6th St, San Francisco, CA 94016",12,11.99, San Francisco,12,37
+21129,21239,315955,ThinkPad Laptop,1,999.99,2019-12-26 17:28:00,"588 Chestnut St, Seattle, WA 98101",12,999.99, Seattle,17,38
+21130,21240,315955,ThinkPad Laptop,1,999.99,2019-12-26 17:28:00,"588 Chestnut St, Seattle, WA 98101",12,999.99, Seattle,17,38
+21356,21466,316173,AAA Batteries (4-pack),1,2.99,2019-12-22 22:44:00,"907 Sunset St, Portland, OR 97035",12,2.99, Portland,22,39
+21357,21467,316173,AAA Batteries (4-pack),1,2.99,2019-12-22 22:44:00,"907 Sunset St, Portland, OR 97035",12,2.99, Portland,22,39
+23230,23351,317971,AA Batteries (4-pack),1,3.84,2019-12-17 18:39:00,"250 Chestnut St, San Francisco, CA 94016",12,3.84, San Francisco,18,40
+23231,23352,317971,AA Batteries (4-pack),1,3.84,2019-12-17 18:39:00,"250 Chestnut St, San Francisco, CA 94016",12,3.84, San Francisco,18,40
+25020,30,176585,Bose SoundSport Headphones,1,99.99,2019-04-07 11:31:00,"823 Highland St, Boston, MA 02215",4,99.99, Boston,11,41
+25021,31,176585,Bose SoundSport Headphones,1,99.99,2019-04-07 11:31:00,"823 Highland St, Boston, MA 02215",4,99.99, Boston,11,41
+26286,1301,177795,Apple Airpods Headphones,1,150.0,2019-04-27 19:45:00,"740 14th St, Seattle, WA 98101",4,150.0, Seattle,19,42
+26287,1302,177795,Apple Airpods Headphones,1,150.0,2019-04-27 19:45:00,"740 14th St, Seattle, WA 98101",4,150.0, Seattle,19,42
+26664,1682,178158,USB-C Charging Cable,1,11.95,2019-04-28 21:13:00,"197 Center St, San Francisco, CA 94016",4,11.95, San Francisco,21,43
+26666,1684,178158,USB-C Charging Cable,1,11.95,2019-04-28 21:13:00,"197 Center St, San Francisco, CA 94016",4,11.95, San Francisco,21,43
+28776,3804,180207,Apple Airpods Headphones,1,150.0,2019-04-13 01:46:00,"196 7th St, Los Angeles, CA 90001",4,150.0, Los Angeles,1,44
+28777,3805,180207,Apple Airpods Headphones,1,150.0,2019-04-13 01:46:00,"196 7th St, Los Angeles, CA 90001",4,150.0, Los Angeles,1,44
+29166,4195,180576,Lightning Charging Cable,1,14.95,2019-04-18 17:23:00,"431 Park St, Dallas, TX 75001",4,14.95, Dallas,17,45
+29167,4196,180576,Lightning Charging Cable,1,14.95,2019-04-18 17:23:00,"431 Park St, Dallas, TX 75001",4,14.95, Dallas,17,45
+29345,4375,180746,AAA Batteries (4-pack),1,2.99,2019-04-30 12:05:00,"398 West St, New York City, NY 10001",4,2.99, New York City,12,46
+29346,4376,180746,AAA Batteries (4-pack),1,2.99,2019-04-30 12:05:00,"398 West St, New York City, NY 10001",4,2.99, New York City,12,46
+29419,4449,180817,Lightning Charging Cable,1,14.95,2019-04-13 18:33:00,"563 13th St, Los Angeles, CA 90001",4,14.95, Los Angeles,18,47
+29420,4450,180817,Lightning Charging Cable,1,14.95,2019-04-13 18:33:00,"563 13th St, Los Angeles, CA 90001",4,14.95, Los Angeles,18,47
+29701,4733,181084,Flatscreen TV,1,300.0,2019-04-07 21:36:00,"1 Walnut St, Boston, MA 02215",4,300.0, Boston,21,48
+29702,4734,181084,Flatscreen TV,1,300.0,2019-04-07 21:36:00,"1 Walnut St, Boston, MA 02215",4,300.0, Boston,21,48
+29872,4905,181246,Wired Headphones,1,11.99,2019-04-09 13:58:00,"342 Hickory St, San Francisco, CA 94016",4,11.99, San Francisco,13,49
+29873,4906,181246,Wired Headphones,1,11.99,2019-04-09 13:58:00,"342 Hickory St, San Francisco, CA 94016",4,11.99, San Francisco,13,49
+30736,5772,182077,AAA Batteries (4-pack),1,2.99,2019-04-13 22:08:00,"730 4th St, New York City, NY 10001",4,2.99, New York City,22,50
+30737,5773,182077,AAA Batteries (4-pack),1,2.99,2019-04-13 22:08:00,"730 4th St, New York City, NY 10001",4,2.99, New York City,22,50
+31203,6241,182523,Lightning Charging Cable,1,14.95,2019-04-24 21:16:00,"990 River St, Boston, MA 02215",4,14.95, Boston,21,51
+31204,6242,182523,Lightning Charging Cable,1,14.95,2019-04-24 21:16:00,"990 River St, Boston, MA 02215",4,14.95, Boston,21,51
+31605,6645,182904,Lightning Charging Cable,1,14.95,2019-04-09 22:15:00,"410 Wilson St, Atlanta, GA 30301",4,14.95, Atlanta,22,52
+31606,6646,182904,Lightning Charging Cable,1,14.95,2019-04-09 22:15:00,"410 Wilson St, Atlanta, GA 30301",4,14.95, Atlanta,22,52
+32328,7371,183587,AAA Batteries (4-pack),1,2.99,2019-04-15 00:21:00,"384 Sunset St, Los Angeles, CA 90001",4,2.99, Los Angeles,0,53
+32329,7372,183587,AAA Batteries (4-pack),1,2.99,2019-04-15 00:21:00,"384 Sunset St, Los Angeles, CA 90001",4,2.99, Los Angeles,0,53
+33493,8539,184717,USB-C Charging Cable,1,11.95,2019-04-04 10:17:00,"439 Forest St, Atlanta, GA 30301",4,11.95, Atlanta,10,54
+33494,8540,184717,USB-C Charging Cable,1,11.95,2019-04-04 10:17:00,"439 Forest St, Atlanta, GA 30301",4,11.95, Atlanta,10,54
+33994,9043,185193,Lightning Charging Cable,1,14.95,2019-04-16 21:38:00,"714 13th St, San Francisco, CA 94016",4,14.95, San Francisco,21,55
+33995,9044,185193,Lightning Charging Cable,1,14.95,2019-04-16 21:38:00,"714 13th St, San Francisco, CA 94016",4,14.95, San Francisco,21,55
+34840,9898,186008,Bose SoundSport Headphones,1,99.99,2019-04-17 19:36:00,"432 Park St, New York City, NY 10001",4,99.99, New York City,19,56
+34841,9899,186008,Bose SoundSport Headphones,1,99.99,2019-04-17 19:36:00,"432 Park St, New York City, NY 10001",4,99.99, New York City,19,56
+36267,11333,187379,USB-C Charging Cable,1,11.95,2019-04-10 19:06:00,"504 10th St, Los Angeles, CA 90001",4,11.95, Los Angeles,19,57
+36268,11334,187379,USB-C Charging Cable,1,11.95,2019-04-10 19:06:00,"504 10th St, Los Angeles, CA 90001",4,11.95, Los Angeles,19,57
+37792,12870,188827,USB-C Charging Cable,1,11.95,2019-04-17 18:17:00,"900 Spruce St, New York City, NY 10001",4,11.95, New York City,18,58
+37793,12871,188827,USB-C Charging Cable,1,11.95,2019-04-17 18:17:00,"900 Spruce St, New York City, NY 10001",4,11.95, New York City,18,58
+39115,14201,190099,AA Batteries (4-pack),1,3.84,2019-04-18 08:07:00,"845 Sunset St, Los Angeles, CA 90001",4,3.84, Los Angeles,8,59
+39116,14202,190099,AA Batteries (4-pack),1,3.84,2019-04-18 08:07:00,"845 Sunset St, Los Angeles, CA 90001",4,3.84, Los Angeles,8,59
+39588,14676,190553,Lightning Charging Cable,1,14.95,2019-04-10 17:38:00,"548 Madison St, New York City, NY 10001",4,14.95, New York City,17,60
+39589,14677,190553,Lightning Charging Cable,1,14.95,2019-04-10 17:38:00,"548 Madison St, New York City, NY 10001",4,14.95, New York City,17,60
+42066,17163,192939,34in Ultrawide Monitor,1,379.99,2019-04-29 21:07:00,"519 Adams St, Seattle, WA 98101",4,379.99, Seattle,21,61
+42067,17164,192939,34in Ultrawide Monitor,1,379.99,2019-04-29 21:07:00,"519 Adams St, Seattle, WA 98101",4,379.99, Seattle,21,61
+43090,18193,193916,20in Monitor,1,109.99,2019-04-18 12:59:00,"653 Cherry St, Dallas, TX 75001",4,109.99, Dallas,12,62
+43091,18194,193916,20in Monitor,1,109.99,2019-04-18 12:59:00,"653 Cherry St, Dallas, TX 75001",4,109.99, Dallas,12,62
+43708,431,150917,Lightning Charging Cable,1,14.95,2019-02-06 16:07:00,"111 10th St, Austin, TX 73301",2,14.95, Austin,16,63
+43709,432,150917,Lightning Charging Cable,1,14.95,2019-02-06 16:07:00,"111 10th St, Austin, TX 73301",2,14.95, Austin,16,63
+43717,440,150925,iPhone,1,700.0,2019-02-07 17:43:00,"784 Elm St, Boston, MA 02215",2,700.0, Boston,17,64
+43719,442,150925,iPhone,1,700.0,2019-02-07 17:43:00,"784 Elm St, Boston, MA 02215",2,700.0, Boston,17,64
+43737,460,150943,USB-C Charging Cable,1,11.95,2019-02-06 19:13:00,"759 1st St, Austin, TX 73301",2,11.95, Austin,19,65
+43738,461,150943,USB-C Charging Cable,1,11.95,2019-02-06 19:13:00,"759 1st St, Austin, TX 73301",2,11.95, Austin,19,65
+43824,547,151024,Wired Headphones,1,11.99,2019-02-19 08:39:00,"35 Pine St, Portland, OR 97035",2,11.99, Portland,8,66
+43825,548,151024,Wired Headphones,1,11.99,2019-02-19 08:39:00,"35 Pine St, Portland, OR 97035",2,11.99, Portland,8,66
+44440,1163,151616,USB-C Charging Cable,1,11.95,2019-02-25 19:29:00,"666 Meadow St, Boston, MA 02215",2,11.95, Boston,19,67
+44441,1164,151616,USB-C Charging Cable,1,11.95,2019-02-25 19:29:00,"666 Meadow St, Boston, MA 02215",2,11.95, Boston,19,67
+44500,1223,151673,Wired Headphones,1,11.99,2019-02-10 21:52:00,"504 Center St, Dallas, TX 75001",2,11.99, Dallas,21,68
+44501,1224,151673,Wired Headphones,1,11.99,2019-02-10 21:52:00,"504 Center St, Dallas, TX 75001",2,11.99, Dallas,21,68
+44693,1416,151856,USB-C Charging Cable,1,11.95,2019-02-06 12:11:00,"475 Jackson St, San Francisco, CA 94016",2,11.95, San Francisco,12,69
+44694,1417,151856,USB-C Charging Cable,1,11.95,2019-02-06 12:11:00,"475 Jackson St, San Francisco, CA 94016",2,11.95, San Francisco,12,69
+45189,1917,152330,Bose SoundSport Headphones,1,99.99,2019-02-25 18:53:00,"827 Dogwood St, Los Angeles, CA 90001",2,99.99, Los Angeles,18,70
+45190,1918,152330,Bose SoundSport Headphones,1,99.99,2019-02-25 18:53:00,"827 Dogwood St, Los Angeles, CA 90001",2,99.99, Los Angeles,18,70
+46201,2936,153304,Wired Headphones,1,11.99,2019-02-12 20:08:00,"74 Meadow St, Austin, TX 73301",2,11.99, Austin,20,71
+46202,2937,153304,Wired Headphones,1,11.99,2019-02-12 20:08:00,"74 Meadow St, Austin, TX 73301",2,11.99, Austin,20,71
+46213,2948,153315,Wired Headphones,1,11.99,2019-02-13 14:47:00,"953 Jefferson St, Atlanta, GA 30301",2,11.99, Atlanta,14,72
+46214,2949,153315,Wired Headphones,1,11.99,2019-02-13 14:47:00,"953 Jefferson St, Atlanta, GA 30301",2,11.99, Atlanta,14,72
+47697,4445,154737,Lightning Charging Cable,1,14.95,2019-02-01 17:59:00,"513 10th St, San Francisco, CA 94016",2,14.95, San Francisco,17,73
+47698,4446,154737,Lightning Charging Cable,1,14.95,2019-02-01 17:59:00,"513 10th St, San Francisco, CA 94016",2,14.95, San Francisco,17,73
+47708,4456,154747,27in 4K Gaming Monitor,1,389.99,2019-02-01 22:46:00,"367 Cedar St, Austin, TX 73301",2,389.99, Austin,22,74
+47709,4457,154747,27in 4K Gaming Monitor,1,389.99,2019-02-01 22:46:00,"367 Cedar St, Austin, TX 73301",2,389.99, Austin,22,74
+48698,5449,155697,AA Batteries (4-pack),1,3.84,2019-02-13 15:17:00,"961 Spruce St, Boston, MA 02215",2,3.84, Boston,15,75
+48699,5450,155697,AA Batteries (4-pack),1,3.84,2019-02-13 15:17:00,"961 Spruce St, Boston, MA 02215",2,3.84, Boston,15,75
+49126,5879,156109,Bose SoundSport Headphones,1,99.99,2019-02-18 09:18:00,"450 Jackson St, Boston, MA 02215",2,99.99, Boston,9,76
+49127,5880,156109,Bose SoundSport Headphones,1,99.99,2019-02-18 09:18:00,"450 Jackson St, Boston, MA 02215",2,99.99, Boston,9,76
+49271,6024,156247,AAA Batteries (4-pack),1,2.99,2019-02-09 07:29:00,"511 Dogwood St, Los Angeles, CA 90001",2,2.99, Los Angeles,7,77
+49272,6025,156247,AAA Batteries (4-pack),1,2.99,2019-02-09 07:29:00,"511 Dogwood St, Los Angeles, CA 90001",2,2.99, Los Angeles,7,77
+51348,8110,158236,AA Batteries (4-pack),1,3.84,2019-02-19 09:49:00,"319 West St, San Francisco, CA 94016",2,3.84, San Francisco,9,78
+51349,8111,158236,AA Batteries (4-pack),1,3.84,2019-02-19 09:49:00,"319 West St, San Francisco, CA 94016",2,3.84, San Francisco,9,78
+51971,8733,158841,34in Ultrawide Monitor,1,379.99,2019-02-01 23:16:00,"786 Willow St, Boston, MA 02215",2,379.99, Boston,23,79
+51972,8734,158841,34in Ultrawide Monitor,1,379.99,2019-02-01 23:16:00,"786 Willow St, Boston, MA 02215",2,379.99, Boston,23,79
+54804,11573,161567,Apple Airpods Headphones,1,150.0,2019-02-10 11:42:00,"413 Walnut St, San Francisco, CA 94016",2,150.0, San Francisco,11,80
+54805,11574,161567,Apple Airpods Headphones,1,150.0,2019-02-10 11:42:00,"413 Walnut St, San Francisco, CA 94016",2,150.0, San Francisco,11,80
+55606,340,162332,Flatscreen TV,1,300.0,2019-03-20 14:23:00,"925 10th St, Atlanta, GA 30301",3,300.0, Atlanta,14,81
+55607,341,162332,Flatscreen TV,1,300.0,2019-03-20 14:23:00,"925 10th St, Atlanta, GA 30301",3,300.0, Atlanta,14,81
+56327,1065,163018,AAA Batteries (4-pack),1,2.99,2019-03-17 14:10:00,"694 Cedar St, Seattle, WA 98101",3,2.99, Seattle,14,82
+56328,1066,163018,AAA Batteries (4-pack),1,2.99,2019-03-17 14:10:00,"694 Cedar St, Seattle, WA 98101",3,2.99, Seattle,14,82
+57396,2141,164046,Bose SoundSport Headphones,1,99.99,2019-03-17 20:44:00,"837 Dogwood St, San Francisco, CA 94016",3,99.99, San Francisco,20,83
+57397,2142,164046,Bose SoundSport Headphones,1,99.99,2019-03-17 20:44:00,"837 Dogwood St, San Francisco, CA 94016",3,99.99, San Francisco,20,83
+58217,2965,164825,Lightning Charging Cable,1,14.95,2019-03-23 18:51:00,"34 Pine St, San Francisco, CA 94016",3,14.95, San Francisco,18,84
+58218,2966,164825,Lightning Charging Cable,1,14.95,2019-03-23 18:51:00,"34 Pine St, San Francisco, CA 94016",3,14.95, San Francisco,18,84
+58586,3337,165180,Lightning Charging Cable,1,14.95,2019-03-24 12:57:00,"597 5th St, Seattle, WA 98101",3,14.95, Seattle,12,85
+58587,3338,165180,Lightning Charging Cable,1,14.95,2019-03-24 12:57:00,"597 5th St, Seattle, WA 98101",3,14.95, Seattle,12,85
+58897,3650,165481,Apple Airpods Headphones,1,150.0,2019-03-19 18:55:00,"422 4th St, Los Angeles, CA 90001",3,150.0, Los Angeles,18,86
+58898,3651,165481,Apple Airpods Headphones,1,150.0,2019-03-19 18:55:00,"422 4th St, Los Angeles, CA 90001",3,150.0, Los Angeles,18,86
+59093,3847,165668,34in Ultrawide Monitor,1,379.99,2019-03-27 11:28:00,"386 Jackson St, San Francisco, CA 94016",3,379.99, San Francisco,11,87
+59094,3848,165668,34in Ultrawide Monitor,1,379.99,2019-03-27 11:28:00,"386 Jackson St, San Francisco, CA 94016",3,379.99, San Francisco,11,87
+59373,4129,165934,USB-C Charging Cable,1,11.95,2019-03-24 08:25:00,"521 Forest St, Seattle, WA 98101",3,11.95, Seattle,8,88
+59374,4130,165934,USB-C Charging Cable,1,11.95,2019-03-24 08:25:00,"521 Forest St, Seattle, WA 98101",3,11.95, Seattle,8,88
+60455,5214,166981,AAA Batteries (4-pack),1,2.99,2019-03-31 01:40:00,"557 Wilson St, Dallas, TX 75001",3,2.99, Dallas,1,89
+60456,5215,166981,AAA Batteries (4-pack),1,2.99,2019-03-31 01:40:00,"557 Wilson St, Dallas, TX 75001",3,2.99, Dallas,1,89
+60922,5684,167429,Lightning Charging Cable,1,14.95,2019-03-27 05:05:00,"430 Lake St, San Francisco, CA 94016",3,14.95, San Francisco,5,90
+60923,5685,167429,Lightning Charging Cable,1,14.95,2019-03-27 05:05:00,"430 Lake St, San Francisco, CA 94016",3,14.95, San Francisco,5,90
+61158,5922,167654,27in FHD Monitor,1,149.99,2019-03-29 15:10:00,"654 5th St, Portland, OR 97035",3,149.99, Portland,15,91
+61159,5923,167654,27in FHD Monitor,1,149.99,2019-03-29 15:10:00,"654 5th St, Portland, OR 97035",3,149.99, Portland,15,91
+62264,7032,168724,Apple Airpods Headphones,1,150.0,2019-03-13 11:25:00,"552 Park St, Los Angeles, CA 90001",3,150.0, Los Angeles,11,92
+62265,7033,168724,Apple Airpods Headphones,1,150.0,2019-03-13 11:25:00,"552 Park St, Los Angeles, CA 90001",3,150.0, Los Angeles,11,92
+62319,7087,168777,Lightning Charging Cable,1,14.95,2019-03-07 14:55:00,"247 Pine St, San Francisco, CA 94016",3,14.95, San Francisco,14,93
+62320,7088,168777,Lightning Charging Cable,1,14.95,2019-03-07 14:55:00,"247 Pine St, San Francisco, CA 94016",3,14.95, San Francisco,14,93
+62434,7202,168888,AA Batteries (4-pack),1,3.84,2019-03-18 14:26:00,"815 Hill St, Los Angeles, CA 90001",3,3.84, Los Angeles,14,94
+62435,7203,168888,AA Batteries (4-pack),1,3.84,2019-03-18 14:26:00,"815 Hill St, Los Angeles, CA 90001",3,3.84, Los Angeles,14,94
+63175,7949,169600,Wired Headphones,1,11.99,2019-03-10 11:12:00,"839 Cedar St, New York City, NY 10001",3,11.99, New York City,11,95
+63176,7950,169600,Wired Headphones,1,11.99,2019-03-10 11:12:00,"839 Cedar St, New York City, NY 10001",3,11.99, New York City,11,95
+63236,8010,169659,Bose SoundSport Headphones,1,99.99,2019-03-22 16:56:00,"680 Forest St, Seattle, WA 98101",3,99.99, Seattle,16,96
+63237,8011,169659,Bose SoundSport Headphones,1,99.99,2019-03-22 16:56:00,"680 Forest St, Seattle, WA 98101",3,99.99, Seattle,16,96
+63709,8486,170109,Apple Airpods Headphones,1,150.0,2019-03-16 13:35:00,"462 Meadow St, Seattle, WA 98101",3,150.0, Seattle,13,97
+63710,8487,170109,Apple Airpods Headphones,1,150.0,2019-03-16 13:35:00,"462 Meadow St, Seattle, WA 98101",3,150.0, Seattle,13,97
+63771,8548,170168,USB-C Charging Cable,1,11.95,2019-03-09 16:58:00,"923 13th St, Los Angeles, CA 90001",3,11.95, Los Angeles,16,98
+63772,8549,170168,USB-C Charging Cable,1,11.95,2019-03-09 16:58:00,"923 13th St, Los Angeles, CA 90001",3,11.95, Los Angeles,16,98
+64969,9748,171322,20in Monitor,1,109.99,2019-03-15 13:45:00,"357 Meadow St, Portland, ME 04101",3,109.99, Portland,13,99
+64970,9749,171322,20in Monitor,1,109.99,2019-03-15 13:45:00,"357 Meadow St, Portland, ME 04101",3,109.99, Portland,13,99
+65021,9800,171373,AA Batteries (4-pack),2,3.84,2019-03-23 22:20:00,"49 Sunset St, Austin, TX 73301",3,7.68, Austin,22,100
+65022,9801,171373,AA Batteries (4-pack),2,3.84,2019-03-23 22:20:00,"49 Sunset St, Austin, TX 73301",3,7.68, Austin,22,100
+65829,10612,172155,USB-C Charging Cable,1,11.95,2019-03-11 23:08:00,"712 1st St, New York City, NY 10001",3,11.95, New York City,23,101
+65830,10613,172155,USB-C Charging Cable,1,11.95,2019-03-11 23:08:00,"712 1st St, New York City, NY 10001",3,11.95, New York City,23,101
+67125,11916,173388,Bose SoundSport Headphones,1,99.99,2019-03-21 15:31:00,"96 Cherry St, San Francisco, CA 94016",3,99.99, San Francisco,15,102
+67126,11917,173388,Bose SoundSport Headphones,1,99.99,2019-03-21 15:31:00,"96 Cherry St, San Francisco, CA 94016",3,99.99, San Francisco,15,102
+68485,13282,174691,Apple Airpods Headphones,1,150.0,2019-03-17 13:22:00,"672 Highland St, Seattle, WA 98101",3,150.0, Seattle,13,103
+68486,13283,174691,Apple Airpods Headphones,1,150.0,2019-03-17 13:22:00,"672 Highland St, Seattle, WA 98101",3,150.0, Seattle,13,103
+68776,13575,174972,USB-C Charging Cable,1,11.95,2019-03-26 23:02:00,"389 10th St, New York City, NY 10001",3,11.95, New York City,23,104
+68777,13576,174972,USB-C Charging Cable,1,11.95,2019-03-26 23:02:00,"389 10th St, New York City, NY 10001",3,11.95, New York City,23,104
+70397,15203,176537,Apple Airpods Headphones,1,150.0,2019-03-12 07:33:00,"80 Church St, Austin, TX 73301",3,150.0, Austin,7,105
+70398,15204,176537,Apple Airpods Headphones,1,150.0,2019-03-12 07:33:00,"80 Church St, Austin, TX 73301",3,150.0, Austin,7,105
+71044,627,237276,Lightning Charging Cable,1,14.95,2019-08-22 10:43:00,"446 2nd St, Boston, MA 02215",8,14.95, Boston,10,106
+71045,628,237276,Lightning Charging Cable,1,14.95,2019-08-22 10:43:00,"446 2nd St, Boston, MA 02215",8,14.95, Boston,10,106
+71341,924,237560,USB-C Charging Cable,1,11.95,2019-08-09 00:26:00,"397 Lincoln St, San Francisco, CA 94016",8,11.95, San Francisco,0,107
+71342,925,237560,USB-C Charging Cable,1,11.95,2019-08-09 00:26:00,"397 Lincoln St, San Francisco, CA 94016",8,11.95, San Francisco,0,107
+72671,2259,238842,Wired Headphones,1,11.99,2019-08-28 17:59:00,"320 Park St, San Francisco, CA 94016",8,11.99, San Francisco,17,108
+72672,2260,238842,Wired Headphones,1,11.99,2019-08-28 17:59:00,"320 Park St, San Francisco, CA 94016",8,11.99, San Francisco,17,108
+74575,4172,240682,27in FHD Monitor,1,149.99,2019-08-12 10:51:00,"869 Jefferson St, Austin, TX 73301",8,149.99, Austin,10,109
+74576,4173,240682,27in FHD Monitor,1,149.99,2019-08-12 10:51:00,"869 Jefferson St, Austin, TX 73301",8,149.99, Austin,10,109
+75099,4700,241182,27in 4K Gaming Monitor,1,389.99,2019-08-31 20:22:00,"580 6th St, New York City, NY 10001",8,389.99, New York City,20,110
+75100,4701,241182,27in 4K Gaming Monitor,1,389.99,2019-08-31 20:22:00,"580 6th St, New York City, NY 10001",8,389.99, New York City,20,110
+76766,6371,242784,Apple Airpods Headphones,1,150.0,2019-08-08 19:38:00,"583 Hill St, Portland, OR 97035",8,150.0, Portland,19,111
+76767,6372,242784,Apple Airpods Headphones,1,150.0,2019-08-08 19:38:00,"583 Hill St, Portland, OR 97035",8,150.0, Portland,19,111
+77761,7372,243728,Macbook Pro Laptop,1,1700.0,2019-08-26 12:57:00,"665 14th St, Los Angeles, CA 90001",8,1700.0, Los Angeles,12,112
+77762,7373,243728,Macbook Pro Laptop,1,1700.0,2019-08-26 12:57:00,"665 14th St, Los Angeles, CA 90001",8,1700.0, Los Angeles,12,112
+78002,7614,243958,Lightning Charging Cable,1,14.95,2019-08-03 19:34:00,"314 Dogwood St, Portland, OR 97035",8,14.95, Portland,19,113
+78003,7615,243958,Lightning Charging Cable,1,14.95,2019-08-03 19:34:00,"314 Dogwood St, Portland, OR 97035",8,14.95, Portland,19,113
+78805,8421,244727,Wired Headphones,1,11.99,2019-08-29 16:00:00,"36 North St, Los Angeles, CA 90001",8,11.99, Los Angeles,16,114
+78806,8422,244727,Wired Headphones,1,11.99,2019-08-29 16:00:00,"36 North St, Los Angeles, CA 90001",8,11.99, Los Angeles,16,114
+80217,9843,246084,Bose SoundSport Headphones,1,99.99,2019-08-17 14:34:00,"731 Cherry St, Dallas, TX 75001",8,99.99, Dallas,14,115
+80218,9844,246084,Bose SoundSport Headphones,1,99.99,2019-08-17 14:34:00,"731 Cherry St, Dallas, TX 75001",8,99.99, Dallas,14,115
+80228,9854,246092,USB-C Charging Cable,1,11.95,2019-08-03 09:47:00,"175 Main St, Los Angeles, CA 90001",8,11.95, Los Angeles,9,116
+80229,9855,246092,USB-C Charging Cable,1,11.95,2019-08-03 09:47:00,"175 Main St, Los Angeles, CA 90001",8,11.95, Los Angeles,9,116
+80418,10044,246275,Lightning Charging Cable,1,14.95,2019-08-26 00:17:00,"491 Lake St, San Francisco, CA 94016",8,14.95, San Francisco,0,117
+80419,10045,246275,Lightning Charging Cable,1,14.95,2019-08-26 00:17:00,"491 Lake St, San Francisco, CA 94016",8,14.95, San Francisco,0,117
+80749,10377,246602,34in Ultrawide Monitor,1,379.99,2019-08-01 14:05:00,"490 Sunset St, Seattle, WA 98101",8,379.99, Seattle,14,118
+80750,10378,246602,34in Ultrawide Monitor,1,379.99,2019-08-01 14:05:00,"490 Sunset St, Seattle, WA 98101",8,379.99, Seattle,14,118
+81205,10836,247041,AAA Batteries (4-pack),2,2.99,2019-08-07 16:38:00,"367 2nd St, Los Angeles, CA 90001",8,5.98, Los Angeles,16,119
+81206,10837,247041,AAA Batteries (4-pack),2,2.99,2019-08-07 16:38:00,"367 2nd St, Los Angeles, CA 90001",8,5.98, Los Angeles,16,119
+81242,10875,247075,USB-C Charging Cable,1,11.95,2019-08-10 19:18:00,"213 Main St, New York City, NY 10001",8,11.95, New York City,19,120
+81243,10876,247075,USB-C Charging Cable,1,11.95,2019-08-10 19:18:00,"213 Main St, New York City, NY 10001",8,11.95, New York City,19,120
+81871,11505,247673,USB-C Charging Cable,1,11.95,2019-08-19 19:27:00,"600 River St, San Francisco, CA 94016",8,11.95, San Francisco,19,121
+81872,11506,247673,USB-C Charging Cable,1,11.95,2019-08-19 19:27:00,"600 River St, San Francisco, CA 94016",8,11.95, San Francisco,19,121
+82076,11710,247868,34in Ultrawide Monitor,1,379.99,2019-08-19 07:39:00,"151 Willow St, New York City, NY 10001",8,379.99, New York City,7,122
+82077,11711,247868,34in Ultrawide Monitor,1,379.99,2019-08-19 07:39:00,"151 Willow St, New York City, NY 10001",8,379.99, New York City,7,122
+82256,11890,248036,USB-C Charging Cable,1,11.95,2019-08-06 19:56:00,"340 Cherry St, San Francisco, CA 94016",8,11.95, San Francisco,19,123
+82257,11891,248036,USB-C Charging Cable,1,11.95,2019-08-06 19:56:00,"340 Cherry St, San Francisco, CA 94016",8,11.95, San Francisco,19,123
+83376,1006,195045,Wired Headphones,1,11.99,2019-05-24 02:22:00,"95 Jefferson St, Atlanta, GA 30301",5,11.99, Atlanta,2,124
+83377,1007,195045,Wired Headphones,1,11.99,2019-05-24 02:22:00,"95 Jefferson St, Atlanta, GA 30301",5,11.99, Atlanta,2,124
+83646,1276,195299,Lightning Charging Cable,1,14.95,2019-05-30 19:33:00,"237 North St, Dallas, TX 75001",5,14.95, Dallas,19,125
+83647,1277,195299,Lightning Charging Cable,1,14.95,2019-05-30 19:33:00,"237 North St, Dallas, TX 75001",5,14.95, Dallas,19,125
+84827,2463,196429,AAA Batteries (4-pack),1,2.99,2019-05-30 17:30:00,"966 11th St, New York City, NY 10001",5,2.99, New York City,17,126
+84828,2464,196429,AAA Batteries (4-pack),1,2.99,2019-05-30 17:30:00,"966 11th St, New York City, NY 10001",5,2.99, New York City,17,126
+86304,3947,197845,USB-C Charging Cable,1,11.95,2019-05-09 15:23:00,"95 Willow St, Dallas, TX 75001",5,11.95, Dallas,15,127
+86305,3948,197845,USB-C Charging Cable,1,11.95,2019-05-09 15:23:00,"95 Willow St, Dallas, TX 75001",5,11.95, Dallas,15,127
+87011,4659,198514,USB-C Charging Cable,1,11.95,2019-05-13 18:56:00,"171 Jackson St, Seattle, WA 98101",5,11.95, Seattle,18,128
+87012,4660,198514,USB-C Charging Cable,1,11.95,2019-05-13 18:56:00,"171 Jackson St, Seattle, WA 98101",5,11.95, Seattle,18,128
+88507,6164,199948,AAA Batteries (4-pack),1,2.99,2019-05-09 16:02:00,"892 2nd St, Los Angeles, CA 90001",5,2.99, Los Angeles,16,129
+88508,6165,199948,AAA Batteries (4-pack),1,2.99,2019-05-09 16:02:00,"892 2nd St, Los Angeles, CA 90001",5,2.99, Los Angeles,16,129
+90241,7905,201606,AA Batteries (4-pack),1,3.84,2019-05-02 14:07:00,"309 Main St, Seattle, WA 98101",5,3.84, Seattle,14,130
+90242,7906,201606,AA Batteries (4-pack),1,3.84,2019-05-02 14:07:00,"309 Main St, Seattle, WA 98101",5,3.84, Seattle,14,130
+90368,8032,201727,AAA Batteries (4-pack),1,2.99,2019-05-08 17:00:00,"659 2nd St, New York City, NY 10001",5,2.99, New York City,17,131
+90369,8033,201727,AAA Batteries (4-pack),1,2.99,2019-05-08 17:00:00,"659 2nd St, New York City, NY 10001",5,2.99, New York City,17,131
+90849,8513,202186,Bose SoundSport Headphones,1,99.99,2019-05-16 07:09:00,"296 1st St, Los Angeles, CA 90001",5,99.99, Los Angeles,7,132
+90850,8514,202186,Bose SoundSport Headphones,1,99.99,2019-05-16 07:09:00,"296 1st St, Los Angeles, CA 90001",5,99.99, Los Angeles,7,132
+90877,8541,202212,Macbook Pro Laptop,1,1700.0,2019-05-25 13:19:00,"10 1st St, San Francisco, CA 94016",5,1700.0, San Francisco,13,133
+90878,8542,202212,Macbook Pro Laptop,1,1700.0,2019-05-25 13:19:00,"10 1st St, San Francisco, CA 94016",5,1700.0, San Francisco,13,133
+92599,10277,203850,AAA Batteries (4-pack),1,2.99,2019-05-18 17:17:00,"54 Adams St, Dallas, TX 75001",5,2.99, Dallas,17,134
+92600,10278,203850,AAA Batteries (4-pack),1,2.99,2019-05-18 17:17:00,"54 Adams St, Dallas, TX 75001",5,2.99, Dallas,17,134
+93810,11493,205018,USB-C Charging Cable,1,11.95,2019-05-16 22:32:00,"859 Lincoln St, Boston, MA 02215",5,11.95, Boston,22,135
+93811,11494,205018,USB-C Charging Cable,1,11.95,2019-05-16 22:32:00,"859 Lincoln St, Boston, MA 02215",5,11.95, Boston,22,135
+96288,13977,207395,USB-C Charging Cable,1,11.95,2019-05-18 07:44:00,"740 Wilson St, San Francisco, CA 94016",5,11.95, San Francisco,7,136
+96289,13978,207395,USB-C Charging Cable,1,11.95,2019-05-18 07:44:00,"740 Wilson St, San Francisco, CA 94016",5,11.95, San Francisco,7,136
+96565,14255,207658,Bose SoundSport Headphones,1,99.99,2019-05-07 16:26:00,"581 Johnson St, Dallas, TX 75001",5,99.99, Dallas,16,137
+96566,14256,207658,Bose SoundSport Headphones,1,99.99,2019-05-07 16:26:00,"581 Johnson St, Dallas, TX 75001",5,99.99, Dallas,16,137
+99216,287,279069,USB-C Charging Cable,1,11.95,2019-11-14 16:30:00,"593 South St, San Francisco, CA 94016",11,11.95, San Francisco,16,138
+99217,288,279069,USB-C Charging Cable,1,11.95,2019-11-14 16:30:00,"593 South St, San Francisco, CA 94016",11,11.95, San Francisco,16,138
+99660,733,279499,Google Phone,1,600.0,2019-11-24 13:51:00,"503 Maple St, Boston, MA 02215",11,600.0, Boston,13,139
+99661,734,279499,Google Phone,1,600.0,2019-11-24 13:51:00,"503 Maple St, Boston, MA 02215",11,600.0, Boston,13,139
+99910,984,279736,Bose SoundSport Headphones,1,99.99,2019-11-05 17:02:00,"770 North St, Dallas, TX 75001",11,99.99, Dallas,17,140
+99911,985,279736,Bose SoundSport Headphones,1,99.99,2019-11-05 17:02:00,"770 North St, Dallas, TX 75001",11,99.99, Dallas,17,140
+99939,1013,279763,AAA Batteries (4-pack),1,2.99,2019-11-27 13:12:00,"522 Pine St, San Francisco, CA 94016",11,2.99, San Francisco,13,141
+99940,1014,279763,AAA Batteries (4-pack),1,2.99,2019-11-27 13:12:00,"522 Pine St, San Francisco, CA 94016",11,2.99, San Francisco,13,141
+100072,1146,279889,Bose SoundSport Headphones,1,99.99,2019-11-18 19:35:00,"499 8th St, Atlanta, GA 30301",11,99.99, Atlanta,19,142
+100073,1147,279889,Bose SoundSport Headphones,1,99.99,2019-11-18 19:35:00,"499 8th St, Atlanta, GA 30301",11,99.99, Atlanta,19,142
+101614,2701,281389,Lightning Charging Cable,1,14.95,2019-11-22 12:28:00,"578 5th St, Los Angeles, CA 90001",11,14.95, Los Angeles,12,143
+101615,2702,281389,Lightning Charging Cable,1,14.95,2019-11-22 12:28:00,"578 5th St, Los Angeles, CA 90001",11,14.95, Los Angeles,12,143
+101815,2902,281581,Wired Headphones,1,11.99,2019-11-04 20:11:00,"819 5th St, New York City, NY 10001",11,11.99, New York City,20,144
+101816,2903,281581,Wired Headphones,1,11.99,2019-11-04 20:11:00,"819 5th St, New York City, NY 10001",11,11.99, New York City,20,144
+102099,3187,281850,27in FHD Monitor,1,149.99,2019-11-05 06:42:00,"423 Highland St, Atlanta, GA 30301",11,149.99, Atlanta,6,145
+102100,3188,281850,27in FHD Monitor,1,149.99,2019-11-05 06:42:00,"423 Highland St, Atlanta, GA 30301",11,149.99, Atlanta,6,145
+102136,3224,281886,USB-C Charging Cable,1,11.95,2019-11-16 16:19:00,"791 Meadow St, Boston, MA 02215",11,11.95, Boston,16,146
+102137,3225,281886,USB-C Charging Cable,1,11.95,2019-11-16 16:19:00,"791 Meadow St, Boston, MA 02215",11,11.95, Boston,16,146
+102342,3432,282089,AAA Batteries (4-pack),1,2.99,2019-11-08 16:41:00,"488 12th St, Portland, OR 97035",11,2.99, Portland,16,147
+102343,3433,282089,AAA Batteries (4-pack),1,2.99,2019-11-08 16:41:00,"488 12th St, Portland, OR 97035",11,2.99, Portland,16,147
+102394,3485,282137,Lightning Charging Cable,1,14.95,2019-11-13 14:40:00,"197 13th St, Los Angeles, CA 90001",11,14.95, Los Angeles,14,148
+102395,3486,282137,Lightning Charging Cable,1,14.95,2019-11-13 14:40:00,"197 13th St, Los Angeles, CA 90001",11,14.95, Los Angeles,14,148
+103847,4943,283528,Wired Headphones,1,11.99,2019-11-13 10:05:00,"486 Johnson St, Los Angeles, CA 90001",11,11.99, Los Angeles,10,149
+103848,4944,283528,Wired Headphones,1,11.99,2019-11-13 10:05:00,"486 Johnson St, Los Angeles, CA 90001",11,11.99, Los Angeles,10,149
+104182,5280,283843,Wired Headphones,1,11.99,2019-11-19 23:13:00,"850 Elm St, New York City, NY 10001",11,11.99, New York City,23,150
+104183,5281,283843,Wired Headphones,1,11.99,2019-11-19 23:13:00,"850 Elm St, New York City, NY 10001",11,11.99, New York City,23,150
+104532,5630,284179,AAA Batteries (4-pack),1,2.99,2019-11-20 20:48:00,"614 Hill St, Dallas, TX 75001",11,2.99, Dallas,20,151
+104533,5631,284179,AAA Batteries (4-pack),1,2.99,2019-11-20 20:48:00,"614 Hill St, Dallas, TX 75001",11,2.99, Dallas,20,151
+104791,5889,284428,USB-C Charging Cable,1,11.95,2019-11-04 21:47:00,"285 Church St, Los Angeles, CA 90001",11,11.95, Los Angeles,21,152
+104792,5890,284428,USB-C Charging Cable,1,11.95,2019-11-04 21:47:00,"285 Church St, Los Angeles, CA 90001",11,11.95, Los Angeles,21,152
+104895,5994,284525,USB-C Charging Cable,1,11.95,2019-11-05 13:29:00,"114 Ridge St, Seattle, WA 98101",11,11.95, Seattle,13,153
+104896,5995,284525,USB-C Charging Cable,1,11.95,2019-11-05 13:29:00,"114 Ridge St, Seattle, WA 98101",11,11.95, Seattle,13,153
+106297,7402,285875,USB-C Charging Cable,1,11.95,2019-11-26 22:10:00,"893 Center St, Atlanta, GA 30301",11,11.95, Atlanta,22,154
+106298,7403,285875,USB-C Charging Cable,1,11.95,2019-11-26 22:10:00,"893 Center St, Atlanta, GA 30301",11,11.95, Atlanta,22,154
+106351,7456,285927,Wired Headphones,1,11.99,2019-11-28 15:31:00,"279 10th St, Austin, TX 73301",11,11.99, Austin,15,155
+106352,7457,285927,Wired Headphones,1,11.99,2019-11-28 15:31:00,"279 10th St, Austin, TX 73301",11,11.99, Austin,15,155
+106822,7931,286383,Wired Headphones,1,11.99,2019-11-27 10:08:00,"541 Washington St, Dallas, TX 75001",11,11.99, Dallas,10,156
+106823,7932,286383,Wired Headphones,1,11.99,2019-11-27 10:08:00,"541 Washington St, Dallas, TX 75001",11,11.99, Dallas,10,156
+108644,9757,288125,Bose SoundSport Headphones,1,99.99,2019-11-17 14:34:00,"385 Lake St, Boston, MA 02215",11,99.99, Boston,14,157
+108645,9758,288125,Bose SoundSport Headphones,1,99.99,2019-11-17 14:34:00,"385 Lake St, Boston, MA 02215",11,99.99, Boston,14,157
+109165,10280,288620,USB-C Charging Cable,1,11.95,2019-11-29 12:54:00,"637 Willow St, San Francisco, CA 94016",11,11.95, San Francisco,12,158
+109166,10281,288620,USB-C Charging Cable,1,11.95,2019-11-29 12:54:00,"637 Willow St, San Francisco, CA 94016",11,11.95, San Francisco,12,158
+109558,10673,288995,Wired Headphones,1,11.99,2019-11-04 23:58:00,"552 Lincoln St, Portland, OR 97035",11,11.99, Portland,23,159
+109559,10674,288995,Wired Headphones,1,11.99,2019-11-04 23:58:00,"552 Lincoln St, Portland, OR 97035",11,11.99, Portland,23,159
+110462,11581,289860,AAA Batteries (4-pack),1,2.99,2019-11-21 13:52:00,"676 Dogwood St, Los Angeles, CA 90001",11,2.99, Los Angeles,13,160
+110463,11582,289860,AAA Batteries (4-pack),1,2.99,2019-11-21 13:52:00,"676 Dogwood St, Los Angeles, CA 90001",11,2.99, Los Angeles,13,160
+112615,13747,291932,Flatscreen TV,1,300.0,2019-11-11 17:16:00,"340 Center St, San Francisco, CA 94016",11,300.0, San Francisco,17,161
+112616,13748,291932,Flatscreen TV,1,300.0,2019-11-11 17:16:00,"340 Center St, San Francisco, CA 94016",11,300.0, San Francisco,17,161
+112634,13766,291949,Lightning Charging Cable,1,14.95,2019-11-30 23:22:00,"114 Elm St, Atlanta, GA 30301",11,14.95, Atlanta,23,162
+112635,13767,291949,Lightning Charging Cable,1,14.95,2019-11-30 23:22:00,"114 Elm St, Atlanta, GA 30301",11,14.95, Atlanta,23,162
+113033,14166,292335,AA Batteries (4-pack),1,3.84,2019-11-09 11:23:00,"834 5th St, Dallas, TX 75001",11,3.84, Dallas,11,163
+113034,14167,292335,AA Batteries (4-pack),1,3.84,2019-11-09 11:23:00,"834 5th St, Dallas, TX 75001",11,3.84, Dallas,11,163
+113846,14979,293114,USB-C Charging Cable,1,11.95,2019-11-29 14:35:00,"145 8th St, Austin, TX 73301",11,11.95, Austin,14,164
+113847,14980,293114,USB-C Charging Cable,1,11.95,2019-11-29 14:35:00,"145 8th St, Austin, TX 73301",11,11.95, Austin,14,164
+113993,15127,293254,Apple Airpods Headphones,1,150.0,2019-11-01 12:07:00,"762 12th St, San Francisco, CA 94016",11,150.0, San Francisco,12,165
+113994,15128,293254,Apple Airpods Headphones,1,150.0,2019-11-01 12:07:00,"762 12th St, San Francisco, CA 94016",11,150.0, San Francisco,12,165
+114099,15233,293356,USB-C Charging Cable,1,11.95,2019-11-13 00:59:00,"394 Dogwood St, Dallas, TX 75001",11,11.95, Dallas,0,166
+114100,15234,293356,USB-C Charging Cable,1,11.95,2019-11-13 00:59:00,"394 Dogwood St, Dallas, TX 75001",11,11.95, Dallas,0,166
+117483,978,260286,AA Batteries (4-pack),1,3.84,2019-10-25 18:18:00,"529 River St, New York City, NY 10001",10,3.84, New York City,18,167
+117484,979,260286,AA Batteries (4-pack),1,3.84,2019-10-25 18:18:00,"529 River St, New York City, NY 10001",10,3.84, New York City,18,167
+117955,1452,260739,AAA Batteries (4-pack),1,2.99,2019-10-09 23:06:00,"372 9th St, Seattle, WA 98101",10,2.99, Seattle,23,168
+117956,1453,260739,AAA Batteries (4-pack),1,2.99,2019-10-09 23:06:00,"372 9th St, Seattle, WA 98101",10,2.99, Seattle,23,168
+118836,2337,261586,AAA Batteries (4-pack),1,2.99,2019-10-11 20:03:00,"703 Main St, Los Angeles, CA 90001",10,2.99, Los Angeles,20,169
+118837,2338,261586,AAA Batteries (4-pack),1,2.99,2019-10-11 20:03:00,"703 Main St, Los Angeles, CA 90001",10,2.99, Los Angeles,20,169
+119350,2853,262078,Bose SoundSport Headphones,1,99.99,2019-10-01 15:22:00,"158 Cherry St, San Francisco, CA 94016",10,99.99, San Francisco,15,170
+119351,2854,262078,Bose SoundSport Headphones,1,99.99,2019-10-01 15:22:00,"158 Cherry St, San Francisco, CA 94016",10,99.99, San Francisco,15,170
+120099,3604,262792,27in 4K Gaming Monitor,1,389.99,2019-10-29 12:55:00,"536 Lakeview St, San Francisco, CA 94016",10,389.99, San Francisco,12,171
+120100,3605,262792,27in 4K Gaming Monitor,1,389.99,2019-10-29 12:55:00,"536 Lakeview St, San Francisco, CA 94016",10,389.99, San Francisco,12,171
+121727,5239,264351,27in FHD Monitor,1,149.99,2019-10-31 22:08:00,"689 6th St, Austin, TX 73301",10,149.99, Austin,22,172
+121728,5240,264351,27in FHD Monitor,1,149.99,2019-10-31 22:08:00,"689 6th St, Austin, TX 73301",10,149.99, Austin,22,172
+121918,5432,264534,AAA Batteries (4-pack),2,2.99,2019-10-24 10:43:00,"381 12th St, Boston, MA 02215",10,5.98, Boston,10,173
+121919,5433,264534,AAA Batteries (4-pack),2,2.99,2019-10-24 10:43:00,"381 12th St, Boston, MA 02215",10,5.98, Boston,10,173
+122632,6149,265224,Lightning Charging Cable,1,14.95,2019-10-01 10:34:00,"304 Highland St, Los Angeles, CA 90001",10,14.95, Los Angeles,10,174
+122633,6150,265224,Lightning Charging Cable,1,14.95,2019-10-01 10:34:00,"304 Highland St, Los Angeles, CA 90001",10,14.95, Los Angeles,10,174
+122897,6415,265480,Lightning Charging Cable,1,14.95,2019-10-23 15:41:00,"341 Lakeview St, San Francisco, CA 94016",10,14.95, San Francisco,15,175
+122898,6416,265480,Lightning Charging Cable,1,14.95,2019-10-23 15:41:00,"341 Lakeview St, San Francisco, CA 94016",10,14.95, San Francisco,15,175
+123192,6711,265765,USB-C Charging Cable,1,11.95,2019-10-24 15:32:00,"660 Center St, Boston, MA 02215",10,11.95, Boston,15,176
+123193,6712,265765,USB-C Charging Cable,1,11.95,2019-10-24 15:32:00,"660 Center St, Boston, MA 02215",10,11.95, Boston,15,176
+123200,6719,265772,AAA Batteries (4-pack),1,2.99,2019-10-18 11:17:00,"518 1st St, Los Angeles, CA 90001",10,2.99, Los Angeles,11,177
+123201,6720,265772,AAA Batteries (4-pack),1,2.99,2019-10-18 11:17:00,"518 1st St, Los Angeles, CA 90001",10,2.99, Los Angeles,11,177
+123723,7247,266280,USB-C Charging Cable,1,11.95,2019-10-02 11:11:00,"53 Dogwood St, Portland, OR 97035",10,11.95, Portland,11,178
+123724,7248,266280,USB-C Charging Cable,1,11.95,2019-10-02 11:11:00,"53 Dogwood St, Portland, OR 97035",10,11.95, Portland,11,178
+124103,7629,266648,Wired Headphones,1,11.99,2019-10-31 12:39:00,"198 West St, Atlanta, GA 30301",10,11.99, Atlanta,12,179
+124104,7630,266648,Wired Headphones,1,11.99,2019-10-31 12:39:00,"198 West St, Atlanta, GA 30301",10,11.99, Atlanta,12,179
+124805,8333,267322,Bose SoundSport Headphones,1,99.99,2019-10-30 00:24:00,"17 Park St, Dallas, TX 75001",10,99.99, Dallas,0,180
+124806,8334,267322,Bose SoundSport Headphones,1,99.99,2019-10-30 00:24:00,"17 Park St, Dallas, TX 75001",10,99.99, Dallas,0,180
+124871,8399,267378,Lightning Charging Cable,1,14.95,2019-10-12 15:16:00,"374 14th St, San Francisco, CA 94016",10,14.95, San Francisco,15,181
+124872,8400,267378,Lightning Charging Cable,1,14.95,2019-10-12 15:16:00,"374 14th St, San Francisco, CA 94016",10,14.95, San Francisco,15,181
+125522,9053,267999,Bose SoundSport Headphones,1,99.99,2019-10-09 11:42:00,"886 Lincoln St, Dallas, TX 75001",10,99.99, Dallas,11,182
+125523,9054,267999,Bose SoundSport Headphones,1,99.99,2019-10-09 11:42:00,"886 Lincoln St, Dallas, TX 75001",10,99.99, Dallas,11,182
+126103,9638,268551,Lightning Charging Cable,1,14.95,2019-10-02 15:20:00,"515 Pine St, San Francisco, CA 94016",10,14.95, San Francisco,15,183
+126104,9639,268551,Lightning Charging Cable,1,14.95,2019-10-02 15:20:00,"515 Pine St, San Francisco, CA 94016",10,14.95, San Francisco,15,183
+127904,11446,270283,Wired Headphones,1,11.99,2019-10-02 14:51:00,"327 Meadow St, San Francisco, CA 94016",10,11.99, San Francisco,14,184
+127905,11447,270283,Wired Headphones,1,11.99,2019-10-02 14:51:00,"327 Meadow St, San Francisco, CA 94016",10,11.99, San Francisco,14,184
+128260,11803,270624,USB-C Charging Cable,1,11.95,2019-10-19 10:41:00,"998 Forest St, Atlanta, GA 30301",10,11.95, Atlanta,10,185
+128261,11804,270624,USB-C Charging Cable,1,11.95,2019-10-19 10:41:00,"998 Forest St, Atlanta, GA 30301",10,11.95, Atlanta,10,185
+130000,13552,272288,27in FHD Monitor,1,149.99,2019-10-17 19:54:00,"456 4th St, San Francisco, CA 94016",10,149.99, San Francisco,19,186
+130001,13553,272288,27in FHD Monitor,1,149.99,2019-10-17 19:54:00,"456 4th St, San Francisco, CA 94016",10,149.99, San Francisco,19,186
+130394,13947,272665,Wired Headphones,1,11.99,2019-10-29 19:52:00,"138 Madison St, Dallas, TX 75001",10,11.99, Dallas,19,187
+130395,13948,272665,Wired Headphones,1,11.99,2019-10-29 19:52:00,"138 Madison St, Dallas, TX 75001",10,11.99, Dallas,19,187
+130524,14077,272790,USB-C Charging Cable,1,11.95,2019-10-25 11:35:00,"424 Ridge St, San Francisco, CA 94016",10,11.95, San Francisco,11,188
+130525,14078,272790,USB-C Charging Cable,1,11.95,2019-10-25 11:35:00,"424 Ridge St, San Francisco, CA 94016",10,11.95, San Francisco,11,188
+131738,15294,273956,AAA Batteries (4-pack),1,2.99,2019-10-25 21:46:00,"835 Elm St, Dallas, TX 75001",10,2.99, Dallas,21,189
+131739,15295,273956,AAA Batteries (4-pack),1,2.99,2019-10-25 21:46:00,"835 Elm St, Dallas, TX 75001",10,2.99, Dallas,21,189
+131893,15449,274101,Lightning Charging Cable,1,14.95,2019-10-19 14:34:00,"227 Hickory St, San Francisco, CA 94016",10,14.95, San Francisco,14,190
+131894,15450,274101,Lightning Charging Cable,1,14.95,2019-10-19 14:34:00,"227 Hickory St, San Francisco, CA 94016",10,14.95, San Francisco,14,190
+131970,15526,274175,Lightning Charging Cable,1,14.95,2019-10-28 07:26:00,"32 River St, Boston, MA 02215",10,14.95, Boston,7,191
+131971,15527,274175,Lightning Charging Cable,1,14.95,2019-10-28 07:26:00,"32 River St, Boston, MA 02215",10,14.95, Boston,7,191
+132003,15560,274207,Apple Airpods Headphones,1,150.0,2019-10-18 14:26:00,"21 4th St, Los Angeles, CA 90001",10,150.0, Los Angeles,14,192
+132004,15561,274207,Apple Airpods Headphones,1,150.0,2019-10-18 14:26:00,"21 4th St, Los Angeles, CA 90001",10,150.0, Los Angeles,14,192
+132865,16432,275028,Lightning Charging Cable,1,14.95,2019-10-25 19:49:00,"72 8th St, Austin, TX 73301",10,14.95, Austin,19,193
+132866,16433,275028,Lightning Charging Cable,1,14.95,2019-10-25 19:49:00,"72 8th St, Austin, TX 73301",10,14.95, Austin,19,193
+134594,18171,276692,20in Monitor,1,109.99,2019-10-23 10:52:00,"939 River St, Atlanta, GA 30301",10,109.99, Atlanta,10,194
+134595,18172,276692,20in Monitor,1,109.99,2019-10-23 10:52:00,"939 River St, Atlanta, GA 30301",10,109.99, Atlanta,10,194
+134716,18293,276810,USB-C Charging Cable,1,11.95,2019-10-30 16:15:00,"432 Walnut St, Seattle, WA 98101",10,11.95, Seattle,16,195
+134717,18294,276810,USB-C Charging Cable,1,11.95,2019-10-30 16:15:00,"432 Walnut St, Seattle, WA 98101",10,11.95, Seattle,16,195
+134963,18541,277044,Apple Airpods Headphones,1,150.0,2019-10-16 11:05:00,"204 Jefferson St, San Francisco, CA 94016",10,150.0, San Francisco,11,196
+134964,18542,277044,Apple Airpods Headphones,1,150.0,2019-10-16 11:05:00,"204 Jefferson St, San Francisco, CA 94016",10,150.0, San Francisco,11,196
+135003,18581,277081,Flatscreen TV,1,300.0,2019-10-27 10:33:00,"301 12th St, Portland, ME 04101",10,300.0, Portland,10,197
+135004,18582,277081,Flatscreen TV,1,300.0,2019-10-27 10:33:00,"301 12th St, Portland, ME 04101",10,300.0, Portland,10,197
+135657,19239,277701,Lightning Charging Cable,1,14.95,2019-10-29 16:21:00,"386 10th St, San Francisco, CA 94016",10,14.95, San Francisco,16,198
+135658,19240,277701,Lightning Charging Cable,1,14.95,2019-10-29 16:21:00,"386 10th St, San Francisco, CA 94016",10,14.95, San Francisco,16,198
+136025,19608,278062,Wired Headphones,1,11.99,2019-10-02 21:39:00,"769 Walnut St, San Francisco, CA 94016",10,11.99, San Francisco,21,199
+136026,19609,278062,Wired Headphones,1,11.99,2019-10-02 21:39:00,"769 Walnut St, San Francisco, CA 94016",10,11.99, San Francisco,21,199
+137666,874,142071,AA Batteries (4-pack),1,3.84,2019-01-17 23:02:00,"131 2nd St, Boston, MA 02215",1,3.84, Boston,23,200
+137667,875,142071,AA Batteries (4-pack),1,3.84,2019-01-17 23:02:00,"131 2nd St, Boston, MA 02215",1,3.84, Boston,23,200
+140900,4125,145143,Lightning Charging Cable,1,14.95,2019-01-06 03:01:00,"182 Jefferson St, San Francisco, CA 94016",1,14.95, San Francisco,3,201
+140901,4126,145143,Lightning Charging Cable,1,14.95,2019-01-06 03:01:00,"182 Jefferson St, San Francisco, CA 94016",1,14.95, San Francisco,3,201
+142579,5810,146765,Google Phone,1,600.0,2019-01-21 11:23:00,"918 Highland St, New York City, NY 10001",1,600.0, New York City,11,202
+142580,5811,146765,Google Phone,1,600.0,2019-01-21 11:23:00,"918 Highland St, New York City, NY 10001",1,600.0, New York City,11,202
+143571,6806,147707,Wired Headphones,1,11.99,2019-01-04 16:50:00,"883 4th St, Dallas, TX 75001",1,11.99, Dallas,16,203
+143572,6807,147707,Wired Headphones,1,11.99,2019-01-04 16:50:00,"883 4th St, Dallas, TX 75001",1,11.99, Dallas,16,203
+144895,8133,148984,USB-C Charging Cable,1,11.95,2019-01-08 17:36:00,"562 14th St, Boston, MA 02215",1,11.95, Boston,17,204
+144896,8134,148984,USB-C Charging Cable,1,11.95,2019-01-08 17:36:00,"562 14th St, Boston, MA 02215",1,11.95, Boston,17,204
+145067,8308,149149,Lightning Charging Cable,1,14.95,2019-01-12 12:30:00,"180 1st St, Boston, MA 02215",1,14.95, Boston,12,205
+145068,8309,149149,Lightning Charging Cable,1,14.95,2019-01-12 12:30:00,"180 1st St, Boston, MA 02215",1,14.95, Boston,12,205
+145228,8469,149308,Apple Airpods Headphones,1,150.0,2019-01-02 23:07:00,"351 Madison St, New York City, NY 10001",1,150.0, New York City,23,206
+145229,8470,149308,Apple Airpods Headphones,1,150.0,2019-01-02 23:07:00,"351 Madison St, New York City, NY 10001",1,150.0, New York City,23,206
+145446,8689,149515,USB-C Charging Cable,1,11.95,2019-01-14 21:19:00,"913 10th St, Los Angeles, CA 90001",1,11.95, Los Angeles,21,207
+145447,8690,149515,USB-C Charging Cable,1,11.95,2019-01-14 21:19:00,"913 10th St, Los Angeles, CA 90001",1,11.95, Los Angeles,21,207
+145679,8922,149738,USB-C Charging Cable,1,11.95,2019-01-11 11:22:00,"612 West St, New York City, NY 10001",1,11.95, New York City,11,208
+145680,8923,149738,USB-C Charging Cable,1,11.95,2019-01-11 11:22:00,"612 West St, New York City, NY 10001",1,11.95, New York City,11,208
+146181,9426,150216,Wired Headphones,1,11.99,2019-01-21 09:20:00,"691 Pine St, San Francisco, CA 94016",1,11.99, San Francisco,9,209
+146182,9427,150216,Wired Headphones,1,11.99,2019-01-21 09:20:00,"691 Pine St, San Francisco, CA 94016",1,11.99, San Francisco,9,209
+146496,20,248171,USB-C Charging Cable,1,11.95,2019-09-05 15:06:00,"705 Hill St, New York City, NY 10001",9,11.95, New York City,15,210
+146497,21,248171,USB-C Charging Cable,1,11.95,2019-09-05 15:06:00,"705 Hill St, New York City, NY 10001",9,11.95, New York City,15,210
+147131,657,248787,AA Batteries (4-pack),1,3.84,2019-09-09 12:30:00,"705 Adams St, San Francisco, CA 94016",9,3.84, San Francisco,12,211
+147132,658,248787,AA Batteries (4-pack),1,3.84,2019-09-09 12:30:00,"705 Adams St, San Francisco, CA 94016",9,3.84, San Francisco,12,211
+148289,1821,249895,34in Ultrawide Monitor,1,379.99,2019-09-19 22:14:00,"901 South St, San Francisco, CA 94016",9,379.99, San Francisco,22,212
+148290,1822,249895,34in Ultrawide Monitor,1,379.99,2019-09-19 22:14:00,"901 South St, San Francisco, CA 94016",9,379.99, San Francisco,22,212
+148306,1838,249910,AAA Batteries (4-pack),1,2.99,2019-09-09 18:34:00,"295 Meadow St, San Francisco, CA 94016",9,2.99, San Francisco,18,213
+148307,1839,249910,AAA Batteries (4-pack),1,2.99,2019-09-09 18:34:00,"295 Meadow St, San Francisco, CA 94016",9,2.99, San Francisco,18,213
+148580,2112,250174,Apple Airpods Headphones,1,150.0,2019-09-30 19:32:00,"490 6th St, New York City, NY 10001",9,150.0, New York City,19,214
+148581,2113,250174,Apple Airpods Headphones,1,150.0,2019-09-30 19:32:00,"490 6th St, New York City, NY 10001",9,150.0, New York City,19,214
+151022,4566,252537,Wired Headphones,1,11.99,2019-09-18 21:37:00,"558 6th St, San Francisco, CA 94016",9,11.99, San Francisco,21,215
+151023,4567,252537,Wired Headphones,1,11.99,2019-09-18 21:37:00,"558 6th St, San Francisco, CA 94016",9,11.99, San Francisco,21,215
+152532,6081,253981,Lightning Charging Cable,1,14.95,2019-09-02 22:32:00,"811 Adams St, Atlanta, GA 30301",9,14.95, Atlanta,22,216
+152533,6082,253981,Lightning Charging Cable,1,14.95,2019-09-02 22:32:00,"811 Adams St, Atlanta, GA 30301",9,14.95, Atlanta,22,216
+153538,7090,254945,Apple Airpods Headphones,1,150.0,2019-09-23 18:09:00,"13 Hill St, Austin, TX 73301",9,150.0, Austin,18,217
+153539,7091,254945,Apple Airpods Headphones,1,150.0,2019-09-23 18:09:00,"13 Hill St, Austin, TX 73301",9,150.0, Austin,18,217
+153929,7482,255318,Macbook Pro Laptop,1,1700.0,2019-09-26 11:58:00,"548 Jackson St, Dallas, TX 75001",9,1700.0, Dallas,11,218
+153930,7483,255318,Macbook Pro Laptop,1,1700.0,2019-09-26 11:58:00,"548 Jackson St, Dallas, TX 75001",9,1700.0, Dallas,11,218
+154003,7557,255390,Lightning Charging Cable,1,14.95,2019-09-09 14:34:00,"505 Hill St, San Francisco, CA 94016",9,14.95, San Francisco,14,219
+154004,7558,255390,Lightning Charging Cable,1,14.95,2019-09-09 14:34:00,"505 Hill St, San Francisco, CA 94016",9,14.95, San Francisco,14,219
+154834,8389,256196,USB-C Charging Cable,1,11.95,2019-09-27 21:09:00,"253 6th St, Boston, MA 02215",9,11.95, Boston,21,220
+154835,8390,256196,USB-C Charging Cable,1,11.95,2019-09-27 21:09:00,"253 6th St, Boston, MA 02215",9,11.95, Boston,21,220
+155235,8793,256588,Apple Airpods Headphones,1,150.0,2019-09-08 18:07:00,"3 Dogwood St, Boston, MA 02215",9,150.0, Boston,18,221
+155236,8794,256588,Apple Airpods Headphones,1,150.0,2019-09-08 18:07:00,"3 Dogwood St, Boston, MA 02215",9,150.0, Boston,18,221
+155417,8975,256763,27in FHD Monitor,1,149.99,2019-09-15 22:28:00,"23 11th St, San Francisco, CA 94016",9,149.99, San Francisco,22,222
+155418,8976,256763,27in FHD Monitor,1,149.99,2019-09-15 22:28:00,"23 11th St, San Francisco, CA 94016",9,149.99, San Francisco,22,222
+156207,9775,257530,USB-C Charging Cable,1,11.95,2019-09-03 11:13:00,"192 Johnson St, San Francisco, CA 94016",9,11.95, San Francisco,11,223
+156208,9776,257530,USB-C Charging Cable,1,11.95,2019-09-03 11:13:00,"192 Johnson St, San Francisco, CA 94016",9,11.95, San Francisco,11,223
+157432,11008,258715,Lightning Charging Cable,1,14.95,2019-09-15 16:50:00,"550 10th St, Portland, OR 97035",9,14.95, Portland,16,224
+157433,11009,258715,Lightning Charging Cable,1,14.95,2019-09-15 16:50:00,"550 10th St, Portland, OR 97035",9,14.95, Portland,16,224
+157767,11343,259035,27in FHD Monitor,1,149.99,2019-09-29 13:52:00,"327 Lake St, San Francisco, CA 94016",9,149.99, San Francisco,13,225
+157768,11344,259035,27in FHD Monitor,1,149.99,2019-09-29 13:52:00,"327 Lake St, San Francisco, CA 94016",9,149.99, San Francisco,13,225
+158037,11617,259296,Apple Airpods Headphones,1,150.0,2019-09-28 16:48:00,"894 6th St, Dallas, TX 75001",9,150.0, Dallas,16,226
+158038,11618,259296,Apple Airpods Headphones,1,150.0,2019-09-28 16:48:00,"894 6th St, Dallas, TX 75001",9,150.0, Dallas,16,226
+158040,11620,259297,Lightning Charging Cable,1,14.95,2019-09-15 18:54:00,"138 Main St, Boston, MA 02215",9,14.95, Boston,18,227
+158041,11621,259297,Lightning Charging Cable,1,14.95,2019-09-15 18:54:00,"138 Main St, Boston, MA 02215",9,14.95, Boston,18,227
+160968,2879,225674,Bose SoundSport Headphones,1,99.99,2019-07-06 09:28:00,"470 Center St, Atlanta, GA 30301",7,99.99, Atlanta,9,228
+160969,2880,225674,Bose SoundSport Headphones,1,99.99,2019-07-06 09:28:00,"470 Center St, Atlanta, GA 30301",7,99.99, Atlanta,9,228
+161661,3579,226333,AAA Batteries (4-pack),1,2.99,2019-07-05 09:33:00,"947 West St, Seattle, WA 98101",7,2.99, Seattle,9,229
+161662,3580,226333,AAA Batteries (4-pack),1,2.99,2019-07-05 09:33:00,"947 West St, Seattle, WA 98101",7,2.99, Seattle,9,229
+161753,3673,226421,Google Phone,1,600.0,2019-07-28 17:21:00,"162 14th St, San Francisco, CA 94016",7,600.0, San Francisco,17,230
+161754,3674,226421,Google Phone,1,600.0,2019-07-28 17:21:00,"162 14th St, San Francisco, CA 94016",7,600.0, San Francisco,17,230
+161862,3783,226526,AAA Batteries (4-pack),1,2.99,2019-07-02 18:05:00,"926 Chestnut St, Atlanta, GA 30301",7,2.99, Atlanta,18,231
+161863,3784,226526,AAA Batteries (4-pack),1,2.99,2019-07-02 18:05:00,"926 Chestnut St, Atlanta, GA 30301",7,2.99, Atlanta,18,231
+161964,3886,226625,Wired Headphones,1,11.99,2019-07-15 23:06:00,"553 Willow St, San Francisco, CA 94016",7,11.99, San Francisco,23,232
+161965,3887,226625,Wired Headphones,1,11.99,2019-07-15 23:06:00,"553 Willow St, San Francisco, CA 94016",7,11.99, San Francisco,23,232
+162486,4409,227128,27in FHD Monitor,1,149.99,2019-07-18 01:22:00,"152 Main St, San Francisco, CA 94016",7,149.99, San Francisco,1,233
+162487,4410,227128,27in FHD Monitor,1,149.99,2019-07-18 01:22:00,"152 Main St, San Francisco, CA 94016",7,149.99, San Francisco,1,233
+162961,4887,227586,Bose SoundSport Headphones,1,99.99,2019-07-25 13:36:00,"416 Sunset St, Los Angeles, CA 90001",7,99.99, Los Angeles,13,234
+162962,4888,227586,Bose SoundSport Headphones,1,99.99,2019-07-25 13:36:00,"416 Sunset St, Los Angeles, CA 90001",7,99.99, Los Angeles,13,234
+163417,5347,228015,AA Batteries (4-pack),1,3.84,2019-07-06 16:53:00,"162 Ridge St, Boston, MA 02215",7,3.84, Boston,16,235
+163418,5348,228015,AA Batteries (4-pack),1,3.84,2019-07-06 16:53:00,"162 Ridge St, Boston, MA 02215",7,3.84, Boston,16,235
+163844,5775,228433,Bose SoundSport Headphones,1,99.99,2019-07-08 20:32:00,"481 Maple St, San Francisco, CA 94016",7,99.99, San Francisco,20,236
+163845,5776,228433,Bose SoundSport Headphones,1,99.99,2019-07-08 20:32:00,"481 Maple St, San Francisco, CA 94016",7,99.99, San Francisco,20,236
+164128,6061,228708,Lightning Charging Cable,1,14.95,2019-07-12 04:17:00,"274 Spruce St, New York City, NY 10001",7,14.95, New York City,4,237
+164129,6062,228708,Lightning Charging Cable,1,14.95,2019-07-12 04:17:00,"274 Spruce St, New York City, NY 10001",7,14.95, New York City,4,237
+165164,7104,229701,27in FHD Monitor,1,149.99,2019-07-25 10:22:00,"696 Adams St, Los Angeles, CA 90001",7,149.99, Los Angeles,10,238
+165165,7105,229701,27in FHD Monitor,1,149.99,2019-07-25 10:22:00,"696 Adams St, Los Angeles, CA 90001",7,149.99, Los Angeles,10,238
+166084,8028,230583,Lightning Charging Cable,1,14.95,2019-07-25 21:05:00,"554 Jackson St, Los Angeles, CA 90001",7,14.95, Los Angeles,21,239
+166085,8029,230583,Lightning Charging Cable,1,14.95,2019-07-25 21:05:00,"554 Jackson St, Los Angeles, CA 90001",7,14.95, Los Angeles,21,239
+166370,8320,230857,USB-C Charging Cable,1,11.95,2019-07-18 12:21:00,"367 Meadow St, Los Angeles, CA 90001",7,11.95, Los Angeles,12,240
+166371,8321,230857,USB-C Charging Cable,1,11.95,2019-07-18 12:21:00,"367 Meadow St, Los Angeles, CA 90001",7,11.95, Los Angeles,12,240
+166780,8733,231254,AAA Batteries (4-pack),1,2.99,2019-07-11 13:41:00,"53 Willow St, New York City, NY 10001",7,2.99, New York City,13,241
+166781,8734,231254,AAA Batteries (4-pack),1,2.99,2019-07-11 13:41:00,"53 Willow St, New York City, NY 10001",7,2.99, New York City,13,241
+168913,10874,233314,Lightning Charging Cable,1,14.95,2019-07-18 15:04:00,"237 4th St, Boston, MA 02215",7,14.95, Boston,15,242
+168914,10875,233314,Lightning Charging Cable,1,14.95,2019-07-18 15:04:00,"237 4th St, Boston, MA 02215",7,14.95, Boston,15,242
+168925,10886,233325,AAA Batteries (4-pack),1,2.99,2019-07-10 22:22:00,"852 Madison St, Los Angeles, CA 90001",7,2.99, Los Angeles,22,243
+168926,10887,233325,AAA Batteries (4-pack),1,2.99,2019-07-10 22:22:00,"852 Madison St, Los Angeles, CA 90001",7,2.99, Los Angeles,22,243
+169722,11685,234091,Lightning Charging Cable,1,14.95,2019-07-02 22:48:00,"202 South St, San Francisco, CA 94016",7,14.95, San Francisco,22,244
+169723,11686,234091,Lightning Charging Cable,1,14.95,2019-07-02 22:48:00,"202 South St, San Francisco, CA 94016",7,14.95, San Francisco,22,244
+169895,11858,234258,Lightning Charging Cable,1,14.95,2019-07-16 15:37:00,"341 2nd St, San Francisco, CA 94016",7,14.95, San Francisco,15,245
+169896,11859,234258,Lightning Charging Cable,1,14.95,2019-07-16 15:37:00,"341 2nd St, San Francisco, CA 94016",7,14.95, San Francisco,15,245
+173048,655,210550,Lightning Charging Cable,1,14.95,2019-06-11 19:41:00,"226 Madison St, Atlanta, GA 30301",6,14.95, Atlanta,19,246
+173049,656,210550,Lightning Charging Cable,1,14.95,2019-06-11 19:41:00,"226 Madison St, Atlanta, GA 30301",6,14.95, Atlanta,19,246
+173470,1079,210950,Apple Airpods Headphones,1,150.0,2019-06-22 20:00:00,"479 Hickory St, New York City, NY 10001",6,150.0, New York City,20,247
+173471,1080,210950,Apple Airpods Headphones,1,150.0,2019-06-22 20:00:00,"479 Hickory St, New York City, NY 10001",6,150.0, New York City,20,247
+173772,1383,211235,AA Batteries (4-pack),1,3.84,2019-06-04 16:48:00,"482 Church St, Los Angeles, CA 90001",6,3.84, Los Angeles,16,248
+173773,1384,211235,AA Batteries (4-pack),1,3.84,2019-06-04 16:48:00,"482 Church St, Los Angeles, CA 90001",6,3.84, Los Angeles,16,248
+174683,2302,212107,Bose SoundSport Headphones,1,99.99,2019-06-28 23:49:00,"398 Walnut St, San Francisco, CA 94016",6,99.99, San Francisco,23,249
+174684,2303,212107,Bose SoundSport Headphones,1,99.99,2019-06-28 23:49:00,"398 Walnut St, San Francisco, CA 94016",6,99.99, San Francisco,23,249
+175653,3278,213035,USB-C Charging Cable,1,11.95,2019-06-23 20:03:00,"398 2nd St, Dallas, TX 75001",6,11.95, Dallas,20,250
+175654,3279,213035,USB-C Charging Cable,1,11.95,2019-06-23 20:03:00,"398 2nd St, Dallas, TX 75001",6,11.95, Dallas,20,250
+177482,5119,214776,USB-C Charging Cable,1,11.95,2019-06-17 19:22:00,"291 2nd St, Portland, ME 04101",6,11.95, Portland,19,251
+177483,5120,214776,USB-C Charging Cable,1,11.95,2019-06-17 19:22:00,"291 2nd St, Portland, ME 04101",6,11.95, Portland,19,251
+177674,5311,214960,Bose SoundSport Headphones,1,99.99,2019-06-20 04:29:00,"616 Cedar St, Portland, OR 97035",6,99.99, Portland,4,252
+177675,5312,214960,Bose SoundSport Headphones,1,99.99,2019-06-20 04:29:00,"616 Cedar St, Portland, OR 97035",6,99.99, Portland,4,252
+177692,5329,214976,iPhone,1,700.0,2019-06-24 23:41:00,"287 6th St, San Francisco, CA 94016",6,700.0, San Francisco,23,253
+177693,5330,214976,iPhone,1,700.0,2019-06-24 23:41:00,"287 6th St, San Francisco, CA 94016",6,700.0, San Francisco,23,253
+178885,6527,216126,Wired Headphones,1,11.99,2019-06-29 07:53:00,"3 12th St, New York City, NY 10001",6,11.99, New York City,7,254
+178886,6528,216126,Wired Headphones,1,11.99,2019-06-29 07:53:00,"3 12th St, New York City, NY 10001",6,11.99, New York City,7,254
+179085,6727,216321,USB-C Charging Cable,1,11.95,2019-06-19 16:11:00,"586 Wilson St, Seattle, WA 98101",6,11.95, Seattle,16,255
+179086,6728,216321,USB-C Charging Cable,1,11.95,2019-06-19 16:11:00,"586 Wilson St, Seattle, WA 98101",6,11.95, Seattle,16,255
+180007,7650,217210,Apple Airpods Headphones,1,150.0,2019-06-11 15:31:00,"258 10th St, Boston, MA 02215",6,150.0, Boston,15,256
+180008,7651,217210,Apple Airpods Headphones,1,150.0,2019-06-11 15:31:00,"258 10th St, Boston, MA 02215",6,150.0, Boston,15,256
+180768,8417,217951,Bose SoundSport Headphones,1,99.99,2019-06-23 11:51:00,"883 Jackson St, Boston, MA 02215",6,99.99, Boston,11,257
+180769,8418,217951,Bose SoundSport Headphones,1,99.99,2019-06-23 11:51:00,"883 Jackson St, Boston, MA 02215",6,99.99, Boston,11,257
+181259,8909,218420,Lightning Charging Cable,1,14.95,2019-06-22 16:25:00,"543 North St, Boston, MA 02215",6,14.95, Boston,16,258
+181260,8910,218420,Lightning Charging Cable,1,14.95,2019-06-22 16:25:00,"543 North St, Boston, MA 02215",6,14.95, Boston,16,258
+181393,9045,218548,AA Batteries (4-pack),1,3.84,2019-06-04 21:21:00,"519 Maple St, Boston, MA 02215",6,3.84, Boston,21,259
+181394,9046,218548,AA Batteries (4-pack),1,3.84,2019-06-04 21:21:00,"519 Maple St, Boston, MA 02215",6,3.84, Boston,21,259
+181614,9266,218756,AAA Batteries (4-pack),1,2.99,2019-06-11 14:54:00,"362 Hickory St, Boston, MA 02215",6,2.99, Boston,14,260
+181615,9267,218756,AAA Batteries (4-pack),1,2.99,2019-06-11 14:54:00,"362 Hickory St, Boston, MA 02215",6,2.99, Boston,14,260
+181884,9537,219007,AA Batteries (4-pack),1,3.84,2019-06-24 11:16:00,"42 8th St, Los Angeles, CA 90001",6,3.84, Los Angeles,11,261
+181885,9538,219007,AA Batteries (4-pack),1,3.84,2019-06-24 11:16:00,"42 8th St, Los Angeles, CA 90001",6,3.84, Los Angeles,11,261
+183324,10982,220392,Lightning Charging Cable,1,14.95,2019-06-08 17:13:00,"472 8th St, Portland, ME 04101",6,14.95, Portland,17,262
+183325,10983,220392,Lightning Charging Cable,1,14.95,2019-06-08 17:13:00,"472 8th St, Portland, ME 04101",6,14.95, Portland,17,262
+183827,11486,220882,Lightning Charging Cable,1,14.95,2019-06-13 17:53:00,"588 Lake St, Boston, MA 02215",6,14.95, Boston,17,263
+183828,11487,220882,Lightning Charging Cable,1,14.95,2019-06-13 17:53:00,"588 Lake St, Boston, MA 02215",6,14.95, Boston,17,263
+184692,12355,221711,Bose SoundSport Headphones,1,99.99,2019-06-15 16:36:00,"139 West St, New York City, NY 10001",6,99.99, New York City,16,264
+184693,12356,221711,Bose SoundSport Headphones,1,99.99,2019-06-15 16:36:00,"139 West St, New York City, NY 10001",6,99.99, New York City,16,264
