@@ -23,7 +23,7 @@ To complete this part, please include the following item in your repository:
 ## Marking Criteria
 
 1. **Load and check the dataset**
-    - Loaded the dataset in `part2_submission.ipynb`, checked all the variables(features) in dataset
+    - Loaded the dataset in `part2_submission.ipynb`, checked all the variables(features) in dataset ✅
 2. **Clean dataset, drop variables**
     - Shown the correlation between variables and `MaxTemp`
     - Dropped irrelevant and highly dependent variables
