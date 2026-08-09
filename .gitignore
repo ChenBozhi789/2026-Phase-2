@@ -4,7 +4,24 @@ __pycache__/
 .DS_Store
 .ipynb_checkpoints/
 
+# Part 1
+data-science/Part1/README.docx
+data-science/Part1/Report.docx
+data-science/Part1/~$*.docx
+
+# Part 2
+output/
+regression_example_cn.ipynb
+regression_example.ipynb
+clean_df(1).csv
+daily-bike-share.csv
+
+
 # Part 3 local Word drafts / Office lock files
 data-science/Part3/README.docx
 data-science/Part3/Report.docx
 data-science/Part3/~$*.docx
+
+Sales Data(Edited).csv
+Multi Orders data.csv
+doc/
