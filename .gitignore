@@ -5,9 +5,7 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Part 1
-data-science/Part1/README.docx
-data-science/Part1/Report.docx
-data-science/Part1/~$*.docx
+
 
 # Part 2
 output/
